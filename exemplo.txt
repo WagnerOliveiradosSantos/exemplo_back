@@ -1,0 +1,18 @@
+Objetivo:
+
+Criar uma API REstFull para controle de produtos
+
+
+Modelo: ok
+    Produto: id, nome, quantidade, valor, observação
+
+Repositorio de produto: ok
+    obterTodos, obterPorId, adicionar, atualizar, deletar.
+
+
+Serviço de produto: ok
+    obterTodos, obterPorId, adicionar, atualizar, deletar.
+
+
+Controller de produto:
+    obterTodos, obterPorId, adicionar, atualizar, deletar.
